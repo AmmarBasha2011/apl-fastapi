@@ -637,7 +637,7 @@ FASTAPI_FUNCS = {
     "مشغل": "actuator",
     "بوابة": "gateway",
     "بروتوكول": "protocol",
-    "mqtt": "mqtt",
+    "رمز_mqtt": "mqtt",
     "mqtt_وكيل": "mqtt_broker",
     "رسالة_ mqtt": "mqtt_message",
     "اشتراك": "subscription",
