@@ -524,7 +524,7 @@
 | `مشغل` | `actuator` | دالة |
 | `بوابة` | `gateway` | دالة |
 | `بروتوكول` | `protocol` | دالة |
-| `mqtt` | `mqtt` | دالة |
+| `رمز_mqtt` | `mqtt` | دالة |
 | `mqtt_وكيل` | `mqtt_broker` | دالة |
 | `رسالة_ mqtt` | `mqtt_message` | دالة |
 | `موضوع` | `topic` | دالة |
