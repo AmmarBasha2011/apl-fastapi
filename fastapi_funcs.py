@@ -67,7 +67,6 @@ FASTAPI_FUNCS = {
     
     # نماذج البيانات (Data Models)
     "نموذج_أساسي": "BaseModel",
-    "نموذج": "BaseModel",
     "نموذج_بيانات": "BaseModel",
     "نموذج_طلب": "BaseModel",
     "نموذج_استجابة": "BaseModel",
@@ -106,7 +105,6 @@ FASTAPI_FUNCS = {
     "خطأ_503": "HTTPException",
     "خطأ_504": "HTTPException",
     "خطأ_بيانات": "RequestValidationError",
-    "خطأ_تحقق": "RequestValidationError",
     "استثناء": "HTTPException",
     "استثناء_عام": "HTTPException",
     
@@ -117,7 +115,6 @@ FASTAPI_FUNCS = {
     "بدون_محتوى": "status.HTTP_204_NO_CONTENT",
     "معدوم": "status.HTTP_301_MOVED_PERMANENTLY",
     "تم_إيجاده": "status.HTTP_302_FOUND",
-    "معدل": "status.HTTP_304_NOT_MODIFIED",
     "طلب_سيء": "status.HTTP_400_BAD_REQUEST",
     "غير_مصرح": "status.HTTP_401_UNAUTHORIZED",
     "محظور": "status.HTTP_403_FORBIDDEN",
@@ -156,18 +153,13 @@ FASTAPI_FUNCS = {
     "تبعية_حقن": "Depends",
     "تبعية_جلسة": "Depends(get_db)",
     "حماية": "Depends(get_current_user",
-    "تحقق_رمز": "Depends(oauth2_scheme)",
     "مصادقة": "Depends(get_current_active_user",
-    "جلسة_قاعدة": "Depends(get_db)",
-    "قاعدة_بيانات": "Depends(get_db)",
     "مستخدم_حالي": "Depends(get_current_user",
-    "رمز_وصول": "Depends(oauth2_scheme)",
     
     # المصادقة (Auth)
     "سجل_دخول_فاست": "login_for_access_token",
     "سجل_خروج_فاست": "logout",
     "رمز_وصول": "create_access_token",
-    "رمز_تحقق": "create_access_token",
     "رمز_جديد": "create_access_token",
     "تحقق_رمز": "verify_access_token",
     "تحقق_من_فاست": "get_current_user",
@@ -189,7 +181,6 @@ FASTAPI_FUNCS = {
     "احفظ_ملف_فاست": "file.save",
     "ملف_آمن_فاست": "secure_filename",
     "اسم_آمن_فاست": "secure_filename",
-    "ملف_مرفوع": "UploadFile",
     "ملف_صورة": "UploadFile",
     "ملف_صوت": "UploadFile",
     "ملف_فيديو": "UploadFile",
@@ -316,10 +307,8 @@ FASTAPI_FUNCS = {
     "رسالة_نجاح": "Message",
     "رسالة_تحذير": "Message",
     "رسالة_معلومة": "Message",
-    "إشعار": "Message",
     "إشعار_نجاح": "Message",
     "إشعار_خطأ": "Message",
-    "تنبيه": "Message",
     "خطأ_حقل": "ErrorDetail",
     
     # التحقق (Validation)
@@ -355,9 +344,7 @@ FASTAPI_FUNCS = {
     "بحث_متقدم": "search",
     
     # الأمان (Security)
-    "تشفير": "encrypt",
     "فك_تشفير": "decrypt",
-    "تجزئة": "hash",
     "ملح": "salt",
     "توقيع": "sign",
     "تحقق_توقيع": "verify",
@@ -375,8 +362,6 @@ FASTAPI_FUNCS = {
     "سجل_استجابة": "log_response",
     "تتبع": "trace",
     "قياس": "metric",
-    "مقياس": "metric",
-    "أداء": "performance",
     "وقت_استجابة": "response_time",
     "معدل_نجاح": "success_rate",
     "معدل_خطأ": "error_rate",
@@ -406,10 +391,7 @@ FASTAPI_FUNCS = {
     "خلفية": "BackgroundTasks",
     "مهمة_خلفية": "BackgroundTasks.add_task",
     "مهمة": "BackgroundTasks.add_task",
-    "جدولة": "scheduler",
     "جدولة_مهمة": "scheduler.add_job",
-    "مهمة_مجدولة": "scheduler.add_job",
-    "مهمة_متكررة": "scheduler.add_job",
     
     # الترقية (WebSocket)
     "ويب_سوكيت": "WebSocket",
@@ -426,17 +408,11 @@ FASTAPI_FUNCS = {
     # الإشعارات (Notifications)
     "إشعار": "notification",
     "إشعار_بريد": "email_notification",
-    "إشعار_دفع": "push_notification",
     "إشعار_رسالة": "sms_notification",
     "بريد": "email",
-    "رسالة_بريد": "email_message",
-    "أرسل_بريد": "send_email",
-    "أرسل_رسالة": "send_sms",
-    "أرسل_إشعار": "send_notification",
     
     # الدفع (Payments)
     "دفع": "payment",
-    "معاملة": "transaction",
     "معاملة_دفع": "payment_transaction",
     "بوابة_دفع": "payment_gateway",
     "طريقة_دفع": "payment_method",
@@ -447,7 +423,6 @@ FASTAPI_FUNCS = {
     "إلغاء_دفع": "cancel_payment",
     "تأكيد_دفع": "confirm_payment",
     "دفع_متكرر": "recurring_payment",
-    "اشتراك": "subscription",
     "خطة_اشتراك": "subscription_plan",
     "فترة_اشتراك": "subscription_period",
     "تجديد_اشتراك": "renew_subscription",
@@ -583,7 +558,6 @@ FASTAPI_FUNCS = {
     "معدل": "rate",
     "نسبة": "percentage",
     "اتجاه": "trend",
-    "تنبؤ": "prediction",
     
     # الذكاء الاصطناعي (AI)
     "ذكاء": "ai",
