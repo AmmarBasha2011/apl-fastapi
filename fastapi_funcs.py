@@ -90,7 +90,7 @@ FASTAPI_FUNCS = {
     "عرض_صفحة": "templates.TemplateResponse",
     
     # الأخطاء (Errors)
-    "خطأ_http": "HTTPException",
+    "استثناء_http": "HTTPException",
     "خطأ_فاست": "HTTPException",
     "خطأ_400_فاست": "HTTPException",
     "خطأ_401_فاست": "HTTPException",
