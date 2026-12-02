@@ -38,7 +38,8 @@ FASTAPI_FUNCS = {
     # تشغيل (Running)
     
     # الطلب (Request)
-    "طلب_-fastapi": "Request",
+    "طلب_فاست": "Request",
+    "شغل_فاست": "uvicorn.run",
     "طلب_جسم": "request.json",
     "طلب_مسار_فاست": "request.path_params",
     "طلب_استعلام": "request.query_params",
@@ -89,7 +90,7 @@ FASTAPI_FUNCS = {
     "عرض_صفحة": "templates.TemplateResponse",
     
     # الأخطاء (Errors)
-    "خطأ_ http": "HTTPException",
+    "خطأ_http": "HTTPException",
     "خطأ_فاست": "HTTPException",
     "خطأ_400_فاست": "HTTPException",
     "خطأ_401_فاست": "HTTPException",
@@ -383,7 +384,7 @@ FASTAPI_FUNCS = {
     "مضيف": "host",
     "عنوان": "url",
     "عنوان_قاعدة": "database_url",
-    "مفتاح_ api": "api_key",
+    "مفتاح_api": "api_key",
     "مفتاح_عام": "public_key",
     "مفتاح_خاص": "private_key",
     
@@ -613,7 +614,7 @@ FASTAPI_FUNCS = {
     "بروتوكول": "protocol",
     "رمز_mqtt": "mqtt",
     "mqtt_وكيل": "mqtt_broker",
-    "رسالة_ mqtt": "mqtt_message",
+    "رسالة_mqtt": "mqtt_message",
     "اشتراك": "subscription",
     "موضوع": "topic",
     
@@ -667,7 +668,7 @@ FASTAPI_HELP = [
     "نموذج_أساسي()           - نموذج بيانات أساسي",
     "حقل(افتراضي, وصف)       - حقل في النموذج",
     "# === الطلب ===",
-    "طلب                       - كائن الطلب",
+    "طلب_فاست                  - كائن الطلب (Request)",
     "طلب_جسم()                - جسم الطلب JSON",
     "طلب_مسار_فاست(مفتاح)          - معاملات المسار",
     "# === الاستجابة ===",
@@ -690,9 +691,9 @@ FASTAPI_HELP = [
     "مهمة(دالة, *حجج)       - إضافة مهمة",
     "# === WebSocket ===",
     "ويب_سوكيت()             - اتصال WebSocket",
-    "أرسل(رسالة)             - إرسال رسالة",
+    "إرسال_مباشر(رسالة)       - إرسال رسالة نصية عبر WebSocket",
 ]
 
 IMPORT_NAME = "fastapi"
-IMPORT_CHECK = r"fastapi\.|(?<![\w.])FastAPI\("
-IMPORT_STATEMENT = "from fastapi import FastAPI, APIRouter, Depends, HTTPException, status, Request, Response, BackgroundTasks, WebSocket, File, UploadFile, Security"
+IMPORT_CHECK = r"fastapi\.|uvicorn\.|(?<![\w.])FastAPI\("
+IMPORT_STATEMENT = "from fastapi import FastAPI, APIRouter, Depends, HTTPException, status, Request, Response, BackgroundTasks, WebSocket, File, UploadFile, Security; import uvicorn"

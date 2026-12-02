@@ -6,7 +6,10 @@
   "entry": "fastapi_funcs.py",
   "license": "PSF-2.0",
   "python": ">=3.9",
-  "requires": [],
+  "requires": [
+    "fastapi",
+    "uvicorn"
+  ],
   "keywords": [
     "apl",
     "arabic",
