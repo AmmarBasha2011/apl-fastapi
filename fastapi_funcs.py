@@ -90,7 +90,7 @@ FASTAPI_FUNCS = {
     "عرض_صفحة": "templates.TemplateResponse",
     
     # الأخطاء (Errors)
-    "خطأ_ http": "HTTPException",
+    "خطأ_http": "HTTPException",
     "خطأ_فاست": "HTTPException",
     "خطأ_400_فاست": "HTTPException",
     "خطأ_401_فاست": "HTTPException",
@@ -384,7 +384,7 @@ FASTAPI_FUNCS = {
     "مضيف": "host",
     "عنوان": "url",
     "عنوان_قاعدة": "database_url",
-    "مفتاح_ api": "api_key",
+    "مفتاح_api": "api_key",
     "مفتاح_عام": "public_key",
     "مفتاح_خاص": "private_key",
     
@@ -614,7 +614,7 @@ FASTAPI_FUNCS = {
     "بروتوكول": "protocol",
     "رمز_mqtt": "mqtt",
     "mqtt_وكيل": "mqtt_broker",
-    "رسالة_ mqtt": "mqtt_message",
+    "رسالة_mqtt": "mqtt_message",
     "اشتراك": "subscription",
     "موضوع": "topic",
     
