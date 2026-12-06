@@ -13,27 +13,6 @@ FASTAPI_FUNCS = {
     "منصة_سريعة": "FastAPI",
     
     # المسارات (Routing)
-    "مسار_جيت": "@app.get",
-    "مسار_بوست": "@app.post",
-    "مسار_حذف": "@app.delete",
-    "مسار_تعديل": "@app.put",
-    "مسار_تصحيح": "@app.patch",
-    "سريع_تصحيح": "@app.patch",
-    "متحكم_فاست": "@app.get",
-    "متحكم_رأس": "@app.head",
-    "خيارات_مسار": "@app.options",
-    "مسار_خيارات": "@app.options",
-    "مسار_رأس": "@app.head",
-    "مسار_مسار": "@app.trace",
-    "سريع_جيت": "@app.get",
-    "سريع_بوست": "@app.post",
-    "سريع_حذف": "@app.delete",
-    "سريع_تعديل": "@app.put",
-    "مسار_سريع": "@app.get",
-    "رابط": "@app.get",
-    "رابط_جيت": "@app.get",
-    "رابط_بوست": "@app.post",
-    "نقطة_نهاية": "@app.get",
     
     # تشغيل (Running)
     
@@ -153,9 +132,6 @@ FASTAPI_FUNCS = {
     "تعتمد": "Depends",
     "تبعية_حقن": "Depends",
     "تبعية_جلسة": "Depends(get_db)",
-    "حماية": "Depends(get_current_user",
-    "مصادقة": "Depends(get_current_active_user",
-    "مستخدم_حالي": "Depends(get_current_user",
     
     # المصادقة (Auth)
     "سجل_دخول_فاست": "login_for_access_token",
@@ -257,8 +233,6 @@ FASTAPI_FUNCS = {
     "إنشاء_جداول": "Base.metadata.create_all",
     "هجرة_فاست": "Base.metadata.create_all",
     "ترحيل_أولي": "Base.metadata.create_all",
-    "ترحيل_تراجع": "alembic downgrade",
-    "ترحيل_ترقية": "alembic upgrade",
     
     # التخزين المؤقت (Caching)
     "كاش": "cache",
@@ -478,7 +452,6 @@ FASTAPI_FUNCS = {
     "تحميل_ملف": "download",
     "ملف_تحميل": "download",
     "تصدير": "export",
-    "استيراد": "import",
     "استيراد_ملف": "import_file",
     "تصدير_ملف": "export_file",
     
