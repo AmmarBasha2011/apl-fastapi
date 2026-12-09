@@ -1,19 +1,20 @@
 {
-  "name": "fastapi",
-  "version": "1.0.0",
-  "title": "مكتبة fastapi للغة APL",
-  "description": "كلمات عربية إضافية للغة APL (fastapi).",
-  "entry": "fastapi_funcs.py",
-  "license": "PSF-2.0",
-  "python": ">=3.9",
-  "requires": [
-    "fastapi",
-    "uvicorn"
-  ],
-  "keywords": [
-    "apl",
-    "arabic",
-    "fastapi"
-  ],
-  "homepage": "https://github.com/AmmarBasha2011/apl-fastapi"
+ "name": "fastapi",
+ "version": "1.0.0",
+ "title": "مكتبة fastapi للغة APL",
+ "description": "كلمات عربية إضافية للغة APL (fastapi).",
+ "entry": "fastapi_funcs.py",
+ "license": "PSF-2.0",
+ "python": ">=3.9",
+ "requires": [
+  "fastapi",
+  "uvicorn"
+ ],
+ "keywords": [
+  "apl",
+  "arabic",
+  "fastapi"
+ ],
+ "homepage": "https://github.com/AmmarBasha2011/apl-fastapi",
+ "package": "fastapi"
 }
